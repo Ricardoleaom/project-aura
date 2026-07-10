@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Studio Aura. Arquitetura e design de interiores de alto padrão em São Paulo por Marina Vasconcelos."
+    />
+    <title>Studio Aura | Arquitetura de Luxo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="src/css/styles.css" />
+  </head>
+  <body>
+    <header class="nav" id="nav">
+      <div class="container nav__inner">
+        <a class="nav__logo" href="#">Studio Aura</a>
+
+        <nav aria-label="Principal">
+          <ul class="nav__links">
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#processo">Projetos</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+
+        <a class="btn btn-ghost nav__cta" href="#contato">Agendar Consultoria</a>
+
+        <button
+          class="nav__toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-mobile"
+          aria-label="Abrir menu"
+        >
+          <span class="nav__toggle-icon"><span></span></span>
+        </button>
+      </div>
+
+      <div class="nav__mobile" id="nav-mobile" hidden>
+        <ul class="nav__mobile-links">
+          <li><a href="#portfolio">Portfólio</a></li>
+          <li><a href="#processo">Projetos</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+        <a class="btn btn-ghost" href="#contato">Agendar Consultoria</a>
+      </div>
+    </header>
+
+    <div id="nav-sentinel" aria-hidden="true"></div>
+
+    <main>
+      <section class="hero" id="inicio" aria-label="Abertura">
+        <div class="hero__media">
+          <video
+            class="hero__video"
+            autoplay
+            muted
+            loop
+            playsinline
+            poster="src/assets/projeto-sala.png"
+          >
+            <source src="src/assets/interior-dark-video.mp4" type="video/mp4" />
+          </video>
+          <div class="hero__overlay"></div>
+        </div>
+
+        <div class="hero__content reveal">
+          <h1 class="headline-xl hero__title">
+            Studio Aura: Luxo Discreto, Design Atemporal
+          </h1>
+          <p class="body-lg hero__subtitle">
+            Experiências residenciais de alto padrão em São Paulo, conduzidas por
+            Marina Vasconcelos.
+          </p>
+          <a class="btn btn-primary" href="#portfolio">Conhecer Projetos</a>
+        </div>
+      </section>
+
+      <section
+        class="build-sequence"
+        id="build-sequence"
+        aria-labelledby="build-sequence-title"
+      >
+        <div class="build-sequence__inner">
+          <div class="build-sequence__pin">
+            <video
+              class="build-sequence__video"
+              muted
+              playsinline
+              preload="auto"
+              poster="src/assets/projeto-cozinha.png"
+            >
+              <source src="src/assets/video-camadas.mp4" type="video/mp4" />
+            </video>
+
+            <div class="build-sequence__veil" aria-hidden="true"></div>
+
+            <div class="build-sequence__content">
+              <p class="label-md build-sequence__eyebrow" id="build-sequence-title">
+                Build Sequence
+              </p>
+
+              <article class="build-sequence__block build-sequence__block--left">
+                <span class="build-sequence__step">01</span>
+                <h2 class="headline-md build-sequence__heading">Curadoria</h2>
+                <p class="body-md build-sequence__text">
+                  Imersão no estilo de vida. Cada camada nasce do briefing —
+                  luz, textura e proporção antes da primeira parede.
+                </p>
+              </article>
+
+              <article class="build-sequence__block build-sequence__block--right">
+                <span class="build-sequence__step">02</span>
+                <h2 class="headline-md build-sequence__heading">Concepção</h2>
+                <p class="body-md build-sequence__text">
+                  Volumetria e materialidade se desdobram em sequência editorial.
+                  O projeto respira sofisticação em cada transição.
+                </p>
+              </article>
+
+              <article class="build-sequence__block build-sequence__block--left">
+                <span class="build-sequence__step">03</span>
+                <h2 class="headline-md build-sequence__heading">Materialização</h2>
+                <p class="body-md build-sequence__text">
+                  Da planta à entrega: rigor técnico, acabamento impecável e
+                  fidelidade absoluta à visão original.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="process" id="processo" aria-labelledby="process-title">
+        <div class="container">
+          <header class="process__header reveal">
+            <h2 class="headline-lg" id="process-title">Nossa Essência</h2>
+            <div class="gold-divider"></div>
+          </header>
+
+          <div class="process__grid">
+            <article class="process__step reveal">
+              <h3 class="headline-sm process__step-title">Curadoria</h3>
+              <p class="body-md">
+                Começamos com uma imersão no seu estilo de vida. O briefing
+                traduz desejos e rotina em intenção arquitetônica clara.
+              </p>
+            </article>
+
+            <article class="process__step reveal">
+              <h3 class="headline-sm process__step-title">Concepção</h3>
+              <div class="process__step-image">
+                <img
+                  src="src/assets/projeto-biblioteca.png"
+                  alt="Mesa de trabalho com plantas, amostras de materiais e ferramentas de desenho."
+                  loading="lazy"
+                  width="800"
+                  height="500"
+                />
+              </div>
+              <p class="body-md">
+                Luz, volumetria e materialidade se integram em camadas de
+                design que respiram sofisticação e coerência.
+              </p>
+            </article>
+
+            <article class="process__step reveal">
+              <h3 class="headline-sm process__step-title">Materialização</h3>
+              <p class="body-md">
+                Acompanhamos cada fase da obra para garantir rigor técnico,
+                acabamento impecável e fidelidade à visão original.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="portfolio" id="portfolio" aria-labelledby="portfolio-title">
+        <div class="container">
+          <h2 class="headline-lg portfolio__title reveal" id="portfolio-title">
+            Portfólio
+          </h2>
+
+          <div class="portfolio__grid">
+            <article class="portfolio__item portfolio__item--wide reveal">
+              <img
+                src="src/assets/projeto-sala.png"
+                alt="Sala de estar contemporânea com sofá curvo e iluminação integrada."
+                loading="lazy"
+                width="1600"
+                height="900"
+              />
+              <div class="portfolio__overlay">
+                <span class="label-md portfolio__category">Residencial</span>
+                <h3 class="headline-md">Apartamento Jardins</h3>
+              </div>
+            </article>
+
+            <article class="portfolio__item portfolio__item--tall reveal">
+              <img
+                src="src/assets/projeto-quarto.png"
+                alt="Suíte master minimalista com cabeceira texturizada e iluminação pendente."
+                loading="lazy"
+                width="800"
+                height="1000"
+              />
+              <div class="portfolio__overlay">
+                <span class="label-md portfolio__category">Suíte Master</span>
+                <h3 class="headline-md">Villa Nova</h3>
+              </div>
+            </article>
+
+            <article class="portfolio__item portfolio__item--square reveal">
+              <img
+                src="src/assets/projeto-cozinha.png"
+                alt="Cozinha contemporânea com ilha em mármore e marcenaria escura."
+                loading="lazy"
+                width="800"
+                height="800"
+              />
+              <div class="portfolio__overlay">
+                <span class="label-md portfolio__category">Cozinha</span>
+                <h3 class="headline-md">Casa Contemporânea</h3>
+              </div>
+            </article>
+
+            <article class="portfolio__item portfolio__item--square reveal">
+              <img
+                src="src/assets/projeto-biblioteca.png"
+                alt="Home office com mesa flutuante e paredes em tom carvão."
+                loading="lazy"
+                width="800"
+                height="800"
+              />
+              <div class="portfolio__overlay">
+                <span class="label-md portfolio__category">Escritório</span>
+                <h3 class="headline-md">Business Suite</h3>
+              </div>
+            </article>
+
+            <article class="portfolio__item portfolio__item--square reveal">
+              <img
+                src="src/assets/projeto-banheiro.png"
+                alt="Banheiro spa com espelho retroiluminado e acabamentos em pedra."
+                loading="lazy"
+                width="800"
+                height="800"
+              />
+              <div class="portfolio__overlay">
+                <span class="label-md portfolio__category">Banheiro</span>
+                <h3 class="headline-md">Minimal Spa</h3>
+              </div>
+            </article>
+
+            <article class="portfolio__item portfolio__item--half reveal">
+              <img
+                src="src/assets/projeto-terracota.png"
+                alt="Terraço de cobertura com lounge externo e vista noturna da cidade."
+                loading="lazy"
+                width="1200"
+                height="675"
+              />
+              <div class="portfolio__overlay">
+                <span class="label-md portfolio__category">Área Externa</span>
+                <h3 class="headline-md">Terraço Aura</h3>
+              </div>
+            </article>
+
+            <article class="portfolio__item portfolio__item--half reveal">
+              <img
+                src="src/assets/projeto-sala-2.png"
+                alt="Sala de jantar ampla com mesa em madeira e luminária escultural."
+                loading="lazy"
+                width="1200"
+                height="675"
+              />
+              <div class="portfolio__overlay">
+                <span class="label-md portfolio__category">Jantar</span>
+                <h3 class="headline-md">Espaço Gastronomia</h3>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="sobre" aria-labelledby="about-title">
+        <div class="container about__grid">
+          <div class="about__visual reveal">
+            <div class="about__frame-accent" aria-hidden="true"></div>
+            <div class="about__portrait">
+              <img
+                src="src/assets/projeto-biblioteca.png"
+                alt="Marina Vasconcelos no estúdio, cercada por amostras de materiais e referências de projeto."
+                loading="lazy"
+                width="900"
+                height="1200"
+              />
+            </div>
+            <span class="about__badge">Founder &amp; Architect</span>
+          </div>
+
+          <div class="about__content reveal">
+            <h2 class="headline-lg" id="about-title">A Alma do Studio</h2>
+            <p class="body-lg">
+              Marina Vasconcelos acredita que arquitetura não preenche espaços.
+              Ela cria cenários para a vida acontecer com plenitude.
+            </p>
+            <p class="body-md">
+              Com olhar treinado para a elegância silenciosa, ela fundou o Studio
+              Aura para oferecer uma experiência boutique. O luxo aparece na
+              precisão do detalhe, na escolha da matéria-prima e no atendimento
+              que trata cada projeto como obra única.
+            </p>
+            <a class="about__link" href="#contato">
+              <span class="about__link-line" aria-hidden="true"></span>
+              Conhecer Nossa História
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials" id="depoimentos" aria-labelledby="testimonials-title">
+        <div class="container">
+          <p class="label-md testimonials__label reveal" id="testimonials-title">
+            Depoimentos
+          </p>
+
+          <div class="testimonials__grid">
+            <blockquote class="testimonial reveal">
+              <svg
+                class="testimonial__quote-icon"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M7.17 6A5.17 5.17 0 0 0 2 11.17V22h8v-8H6.83A3.83 3.83 0 0 1 10.66 10 5.17 5.17 0 0 0 7.17 6zm12 0A5.17 5.17 0 0 0 14 11.17V22h8v-8h-3.17A3.83 3.83 0 0 1 22.66 10 5.17 5.17 0 0 0 19.17 6z"
+                />
+              </svg>
+              <p class="testimonial__text">
+                "O Studio Aura captou a essência do que buscávamos sem que
+                precisássemos dizer muito. Um luxo que se sente."
+              </p>
+              <footer class="label-md testimonial__author">
+                Aline S., Diretora
+              </footer>
+            </blockquote>
+
+            <blockquote class="testimonial reveal">
+              <svg
+                class="testimonial__quote-icon"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M7.17 6A5.17 5.17 0 0 0 2 11.17V22h8v-8H6.83A3.83 3.83 0 0 1 10.66 10 5.17 5.17 0 0 0 7.17 6zm12 0A5.17 5.17 0 0 0 14 11.17V22h8v-8h-3.17A3.83 3.83 0 0 1 22.66 10 5.17 5.17 0 0 0 19.17 6z"
+                />
+              </svg>
+              <p class="testimonial__text">
+                "A precisão técnica de Marina e sua equipe é rara. O projeto foi
+                entregue com perfeição absoluta."
+              </p>
+              <footer class="label-md testimonial__author">
+                Ricardo M., Empresário
+              </footer>
+            </blockquote>
+
+            <blockquote class="testimonial reveal">
+              <svg
+                class="testimonial__quote-icon"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M7.17 6A5.17 5.17 0 0 0 2 11.17V22h8v-8H6.83A3.83 3.83 0 0 1 10.66 10 5.17 5.17 0 0 0 7.17 6zm12 0A5.17 5.17 0 0 0 14 11.17V22h8v-8h-3.17A3.83 3.83 0 0 1 22.66 10 5.17 5.17 0 0 0 19.17 6z"
+                />
+              </svg>
+              <p class="testimonial__text">
+                "Transformaram nossa cobertura em refúgio no meio de São Paulo.
+                Experiência impecável do início ao fim."
+              </p>
+              <footer class="label-md testimonial__author">
+                Carla V., Arquiteta
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contato" aria-labelledby="contact-title">
+        <div class="container contact__grid">
+          <div class="contact__intro reveal">
+            <h2 class="headline-lg" id="contact-title">
+              Vamos Iniciar seu Projeto?
+            </h2>
+            <p class="body-lg">
+              Agende uma consultoria exclusiva para discutir sua visão e como
+              podemos materializá-la.
+            </p>
+
+            <a
+              class="contact__whatsapp"
+              href="https://wa.me/5511987654321"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="contact__whatsapp-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"
+                  />
+                </svg>
+              </span>
+              <span>
+                <span class="label-md contact__whatsapp-label">WhatsApp Business</span>
+                <span class="contact__whatsapp-number">+55 11 98765-4321</span>
+              </span>
+            </a>
+          </div>
+
+          <div class="contact__form-panel reveal">
+            <p class="form-success" id="form-success" role="status">
+              Mensagem enviada. Entraremos em contato em breve.
+            </p>
+
+            <form id="contact-form" novalidate>
+              <div class="form-field">
+                <label for="nome">Nome Completo</label>
+                <input
+                  id="nome"
+                  name="nome"
+                  type="text"
+                  autocomplete="name"
+                  required
+                  placeholder="Seu nome"
+                />
+                <span class="form-error" id="nome-error"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="email">E-mail</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                  placeholder="seu@email.com"
+                />
+                <span class="form-error" id="email-error"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="mensagem">Mensagem</label>
+                <textarea
+                  id="mensagem"
+                  name="mensagem"
+                  rows="4"
+                  required
+                  placeholder="Fale um pouco sobre seu projeto"
+                ></textarea>
+                <span class="form-error" id="mensagem-error"></span>
+              </div>
+
+              <button class="btn btn-primary btn-full" type="submit">
+                Enviar Mensagem
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div>
+          <p class="footer__brand">Studio Aura</p>
+          <p class="footer__tagline">O escritório para arquitetura de luxo</p>
+        </div>
+
+        <ul class="footer__social">
+          <li>
+            <a href="#" target="_blank" rel="noopener noreferrer">Instagram</a>
+          </li>
+          <li>
+            <a href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </li>
+          <li>
+            <a href="#" target="_blank" rel="noopener noreferrer">Facebook</a>
+          </li>
+          <li>
+            <a
+              href="https://wa.me/5511987654321"
+              target="_blank"
+              rel="noopener noreferrer"
+              >WhatsApp</a
+            >
+          </li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"
+      defer
+    ></script>
+    <script src="src/js/main.js" defer></script>
+  </body>
+</html>
