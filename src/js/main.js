@@ -103,7 +103,7 @@
     if (!video || !Number.isFinite(videoDuration) || videoDuration <= 0) return;
 
     const clamped = gsap.utils.clamp(0, 1, progress);
-    const targetTime = videoDuration * (1 - clamped);
+    const targetTime = videoDuration * clamped;
 
     if (Math.abs(video.currentTime - targetTime) > 0.015) {
       video.currentTime = targetTime;
@@ -177,7 +177,7 @@
       gsap.set(blocks[0], { x: -48 });
       gsap.set(blocks[1], { x: 48 });
       gsap.set(blocks[2], { x: -48 });
-      setVideoTime(videoDuration);
+      setVideoTime(0);
       document.documentElement.classList.add("scroll-trigger-active");
 
       buildSequenceTimeline = gsap.timeline({
@@ -201,10 +201,10 @@
             syncBuildSequenceVideo(self.progress, videoDuration, video);
           },
           onLeave: () => {
-            setVideoTime(0);
+            setVideoTime(videoDuration);
           },
           onLeaveBack: () => {
-            setVideoTime(videoDuration);
+            setVideoTime(0);
           },
         },
       });
