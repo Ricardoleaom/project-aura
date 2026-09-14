@@ -290,12 +290,23 @@
       refreshBuildSequence();
     };
 
+    const primeVideo = () => {
+      // iOS Safari never decodes/paints a frame for a video that is only
+      // seeked via currentTime — it has to actually play at least once first.
+      const playPromise = video.play();
+      if (playPromise && typeof playPromise.then === "function") {
+        return playPromise.then(() => video.pause()).catch(() => {});
+      }
+      video.pause();
+      return Promise.resolve();
+    };
+
     const onVideoReady = () => {
       if (!video.duration || !Number.isFinite(video.duration)) return;
 
       videoDuration = video.duration;
       isVideoReady = true;
-      initSequence();
+      primeVideo().then(initSequence);
     };
 
     if (video.readyState >= 1 && video.duration) {
