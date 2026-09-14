@@ -773,13 +773,47 @@ textarea {
 }
 
 .portfolio__item:hover .portfolio__overlay,
-.portfolio__item:focus-within .portfolio__overlay {
+.portfolio__item:focus-within .portfolio__overlay,
+.portfolio__item.is-active .portfolio__overlay {
   opacity: 1;
 }
 
 .portfolio__category {
   color: var(--secondary);
   margin-bottom: 0.5rem;
+}
+
+/* Touch affordance — hover overlays are invisible on touch devices,
+   so items get a persistent tap hint and toggle the overlay on tap. */
+@media (hover: none) {
+  .portfolio__item {
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .portfolio__item::after {
+    content: "+";
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    z-index: 1;
+    width: 2rem;
+    height: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid color-mix(in srgb, var(--secondary) 55%, transparent);
+    border-radius: 50%;
+    background: color-mix(in srgb, var(--surface-container-lowest) 55%, transparent);
+    color: var(--secondary);
+    font-size: 1rem;
+    line-height: 1;
+    transition: transform var(--transition), opacity var(--transition);
+  }
+
+  .portfolio__item.is-active::after {
+    transform: rotate(45deg);
+  }
 }
 
 /* About */
@@ -1070,6 +1104,51 @@ textarea {
 
 .form-success.is-visible {
   display: block;
+}
+
+/* Floating mobile contact button */
+
+.mobile-fab {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+  z-index: 80;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--secondary);
+  color: var(--on-secondary);
+  box-shadow: 0 8px 24px color-mix(in srgb, var(--surface-container-lowest) 55%, transparent);
+  opacity: 0;
+  transform: translateY(1rem) scale(0.9);
+  pointer-events: none;
+  transition: opacity var(--transition), transform var(--transition), filter var(--transition);
+}
+
+.mobile-fab.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+.mobile-fab:active {
+  filter: brightness(1.08);
+  transform: scale(0.95);
+}
+
+.mobile-fab svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .mobile-fab {
+    display: none;
+  }
 }
 
 /* Footer */

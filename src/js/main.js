@@ -8,9 +8,13 @@
   const contactForm = document.getElementById("contact-form");
   const formSuccess = document.getElementById("form-success");
   const revealElements = document.querySelectorAll(".reveal");
+  const portfolioItems = document.querySelectorAll(".portfolio__item");
+  const mobileFab = document.getElementById("mobile-fab");
+  const heroSection = document.getElementById("inicio");
   const prefersReducedMotion = window.matchMedia(
     "(prefers-reduced-motion: reduce)"
   ).matches;
+  const isTouchDevice = window.matchMedia("(hover: none)").matches;
 
   let buildSequenceTimeline = null;
 
@@ -96,7 +100,45 @@
   }
 
   function getBuildSequenceScrollLength() {
-    return Math.max(window.innerHeight * 3, 2400);
+    const isMobile = window.innerWidth < 768;
+    const multiplier = isMobile ? 1.8 : 3;
+    const minLength = isMobile ? 1400 : 2400;
+    return Math.max(window.innerHeight * multiplier, minLength);
+  }
+
+  function setupPortfolioTouch() {
+    if (!isTouchDevice || !portfolioItems.length) return;
+
+    portfolioItems.forEach((item) => {
+      item.addEventListener("click", (event) => {
+        const alreadyActive = item.classList.contains("is-active");
+
+        portfolioItems.forEach((other) => other.classList.remove("is-active"));
+
+        if (!alreadyActive) {
+          item.classList.add("is-active");
+          event.preventDefault();
+        }
+      });
+    });
+
+    document.addEventListener("click", (event) => {
+      if (event.target.closest(".portfolio__item")) return;
+      portfolioItems.forEach((item) => item.classList.remove("is-active"));
+    });
+  }
+
+  function setupMobileFab() {
+    if (!mobileFab || !heroSection) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        mobileFab.classList.toggle("is-visible", !entry.isIntersecting);
+      },
+      { threshold: 0, rootMargin: "0px" }
+    );
+
+    observer.observe(heroSection);
   }
 
   function syncBuildSequenceVideo(progress, videoDuration, video) {
@@ -375,6 +417,8 @@
   setupNav();
   setupReveal();
   setupBuildSequence();
+  setupPortfolioTouch();
+  setupMobileFab();
   initContactForm();
   initVideos();
   initScrollSync();
